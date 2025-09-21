@@ -1,6 +1,6 @@
 # obsidian-css-snippets
 
-Obsidian's CSS snippet.
+Obsidian's CSS snippets.
 
 ## Usage
 
