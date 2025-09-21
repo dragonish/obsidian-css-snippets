@@ -1,0 +1,1647 @@
+pre[class^='language-']::after {
+  position: absolute;
+  top: var(--size-2-3);
+  right: var(--size-2-3);
+  padding: var(--size-2-1) var(--size-4-2);
+  background-color: rgba(var(--mono-rgb-100), 0.05);
+  color: var(--text-muted);
+  font-size: 0.8em;
+  border-radius: var(--radius-s);
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 2s ease-out, visibility 0s linear;
+}
+
+pre[class^='language-']:hover::after {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.1s ease-out, visibility 0s linear;
+}
+
+pre.language-abap::after {
+  content: 'ABAP';
+}
+
+pre.language-abnf::after {
+  content: 'ABNF';
+}
+
+pre.language-actionscript::after {
+  content: 'ActionScript';
+}
+
+pre.language-ada::after {
+  content: 'Ada';
+}
+
+pre.language-adoc::after {
+  content: 'AsciiDoc';
+}
+
+pre.language-agda::after {
+  content: 'Agda';
+}
+
+pre.language-al::after {
+  content: 'AL';
+}
+
+pre.language-antlr4::after {
+  content: 'ANTLR4';
+}
+
+pre.language-apacheconf::after {
+  content: 'Apache Configuration';
+}
+
+pre.language-apex::after {
+  content: 'Apex';
+}
+
+pre.language-apl::after {
+  content: 'APL';
+}
+
+pre.language-applescript::after {
+  content: 'AppleScript';
+}
+
+pre.language-aql::after {
+  content: 'AQL';
+}
+
+pre.language-arduino::after {
+  content: 'Arduino';
+}
+
+pre.language-arff::after {
+  content: 'ARFF';
+}
+
+pre.language-arm-asm::after {
+  content: 'ARM Assembly';
+}
+
+pre.language-armasm::after {
+  content: 'ARM Assembly';
+}
+
+pre.language-art::after {
+  content: 'Arturo';
+}
+
+pre.language-arturo::after {
+  content: 'Arturo';
+}
+
+pre.language-asciidoc::after {
+  content: 'AsciiDoc';
+}
+
+pre.language-asm6502::after {
+  content: '6502 Assembly';
+}
+
+pre.language-asmatmel::after {
+  content: 'Atmel AVR Assembly';
+}
+
+pre.language-aspnet::after {
+  content: 'ASP.NET (C#)';
+}
+
+pre.language-atom::after {
+  content: 'Atom (XML)';
+}
+
+pre.language-autohotkey::after {
+  content: 'AutoHotkey';
+}
+
+pre.language-autoit::after {
+  content: 'AutoIt';
+}
+
+pre.language-avdl::after {
+  content: 'Avro IDL';
+}
+
+pre.language-avisynth::after {
+  content: 'AviSynth';
+}
+
+pre.language-avro-idl::after {
+  content: 'Avro IDL';
+}
+
+pre.language-avs::after {
+  content: 'AviSynth';
+}
+
+pre.language-awk::after {
+  content: 'AWK';
+}
+
+pre.language-bash::after {
+  content: 'Bash';
+}
+
+pre.language-basic::after {
+  content: 'BASIC';
+}
+
+pre.language-batch::after {
+  content: 'Batch';
+}
+
+pre.language-bbcode::after {
+  content: 'BBcode';
+}
+
+pre.language-bbj::after {
+  content: 'BBj';
+}
+
+pre.language-bicep::after {
+  content: 'Bicep';
+}
+
+pre.language-birb::after {
+  content: 'Birb';
+}
+
+pre.language-bison::after {
+  content: 'Bison';
+}
+
+pre.language-bnf::after {
+  content: 'BNF';
+}
+
+pre.language-bqn::after {
+  content: 'BQN';
+}
+
+pre.language-brainfuck::after {
+  content: 'Brainfuck';
+}
+
+pre.language-brightscript::after {
+  content: 'BrightScript';
+}
+
+pre.language-bro::after {
+  content: 'Bro';
+}
+
+pre.language-bsl::after {
+  content: 'BSL (1C:Enterprise)';
+}
+
+pre.language-c::after {
+  content: 'C';
+}
+
+pre.language-cfc::after {
+  content: 'CFScript';
+}
+
+pre.language-cfscript::after {
+  content: 'CFScript';
+}
+
+pre.language-chaiscript::after {
+  content: 'ChaiScript';
+}
+
+pre.language-cil::after {
+  content: 'CIL';
+}
+
+pre.language-cilk::after {
+  content: 'Cilk/C++';
+}
+
+pre.language-cilk-c::after {
+  content: 'Cilk/C';
+}
+
+pre.language-cilk-cpp::after {
+  content: 'Cilk/C++';
+}
+
+pre.language-cilkc::after {
+  content: 'Cilk/C';
+}
+
+pre.language-cilkcpp::after {
+  content: 'Cilk/C++';
+}
+
+pre.language-clike::after {
+  content: 'C-like';
+}
+
+pre.language-clojure::after {
+  content: 'Clojure';
+}
+
+pre.language-cmake::after {
+  content: 'CMake';
+}
+
+pre.language-cobol::after {
+  content: 'COBOL';
+}
+
+pre.language-coffee::after {
+  content: 'CoffeeScript';
+}
+
+pre.language-coffeescript::after {
+  content: 'CoffeeScript';
+}
+
+pre.language-conc::after {
+  content: 'Concurnas';
+}
+
+pre.language-concurnas::after {
+  content: 'Concurnas';
+}
+
+pre.language-context::after {
+  content: 'ConTeXt (LaTeX)';
+}
+
+pre.language-cooklang::after {
+  content: 'Cooklang';
+}
+
+pre.language-coq::after {
+  content: 'Coq';
+}
+
+pre.language-cpp::after {
+  content: 'C++';
+}
+
+pre.language-crystal::after {
+  content: 'Crystal';
+}
+
+pre.language-cs::after {
+  content: 'C#';
+}
+
+pre.language-csharp::after {
+  content: 'C#';
+}
+
+pre.language-cshtml::after {
+  content: 'Razor C#';
+}
+
+pre.language-csp::after {
+  content: 'Content-Security-Policy';
+}
+
+pre.language-css::after {
+  content: 'CSS';
+}
+
+pre.language-css-extras::after {
+  content: 'CSS Extras';
+}
+
+pre.language-css-selector::after {
+  content: 'CSS Selector';
+}
+
+pre.language-csv::after {
+  content: 'CSV';
+}
+
+pre.language-cue::after {
+  content: 'CUE';
+}
+
+pre.language-cypher::after {
+  content: 'Cypher';
+}
+
+pre.language-d::after {
+  content: 'D';
+}
+
+pre.language-dart::after {
+  content: 'Dart';
+}
+
+pre.language-dataweave::after {
+  content: 'DataWeave';
+}
+
+pre.language-dax::after {
+  content: 'DAX';
+}
+
+pre.language-dhall::after {
+  content: 'Dhall';
+}
+
+pre.language-diff::after {
+  content: 'Diff';
+}
+
+pre.language-django::after {
+  content: 'Django/Jinja2';
+}
+
+pre.language-dns-zone::after {
+  content: 'DNS zone file';
+}
+
+pre.language-dns-zone-file::after {
+  content: 'DNS zone file';
+}
+
+pre.language-docker::after {
+  content: 'Docker';
+}
+
+pre.language-dockerfile::after {
+  content: 'Docker';
+}
+
+pre.language-dot::after {
+  content: 'DOT (Graphviz)';
+}
+
+pre.language-dotnet::after {
+  content: 'C#';
+}
+
+pre.language-ebnf::after {
+  content: 'EBNF';
+}
+
+pre.language-editorconfig::after {
+  content: 'EditorConfig';
+}
+
+pre.language-eiffel::after {
+  content: 'Eiffel';
+}
+
+pre.language-ejs::after {
+  content: 'EJS';
+}
+
+pre.language-elisp::after {
+  content: 'Lisp';
+}
+
+pre.language-elixir::after {
+  content: 'Elixir';
+}
+
+pre.language-elm::after {
+  content: 'Elm';
+}
+
+pre.language-emacs::after {
+  content: 'Lisp';
+}
+
+pre.language-emacs-lisp::after {
+  content: 'Lisp';
+}
+
+pre.language-erb::after {
+  content: 'ERB';
+}
+
+pre.language-erlang::after {
+  content: 'Erlang';
+}
+
+pre.language-eta::after {
+  content: 'Eta (EJS)';
+}
+
+pre.language-etlua::after {
+  content: 'Embedded Lua templating';
+}
+
+pre.language-excel-formula::after {
+  content: 'Excel Formula';
+}
+
+pre.language-factor::after {
+  content: 'Factor';
+}
+
+pre.language-false::after {
+  content: 'False';
+}
+
+pre.language-firestore-security-rules::after {
+  content: 'Firestore security rules';
+}
+
+pre.language-flow::after {
+  content: 'Flow';
+}
+
+pre.language-fortran::after {
+  content: 'Fortran';
+}
+
+pre.language-fsharp::after {
+  content: 'F#';
+}
+
+pre.language-ftl::after {
+  content: 'FreeMarker Template Language';
+}
+
+pre.language-g4::after {
+  content: 'ANTLR4';
+}
+
+pre.language-gamemakerlanguage::after {
+  content: 'GameMaker Language';
+}
+
+pre.language-gap::after {
+  content: 'GAP (CAS)';
+}
+
+pre.language-gawk::after {
+  content: 'GAWK (AWK)';
+}
+
+pre.language-gcode::after {
+  content: 'G-code';
+}
+
+pre.language-gdscript::after {
+  content: 'GDScript';
+}
+
+pre.language-gedcom::after {
+  content: 'GEDCOM';
+}
+
+pre.language-gettext::after {
+  content: 'gettext';
+}
+
+pre.language-gherkin::after {
+  content: 'Gherkin';
+}
+
+pre.language-git::after {
+  content: 'Git';
+}
+
+pre.language-gitignore::after {
+  content: '.gitignore (.ignore)';
+}
+
+pre.language-glsl::after {
+  content: 'GLSL';
+}
+
+pre.language-gml::after {
+  content: 'GameMaker Language';
+}
+
+pre.language-gn::after {
+  content: 'GN';
+}
+
+pre.language-gni::after {
+  content: 'GN';
+}
+
+pre.language-go::after {
+  content: 'Go';
+}
+
+pre.language-go-mod::after {
+  content: 'Go module';
+}
+
+pre.language-go-module::after {
+  content: 'Go module';
+}
+
+pre.language-gradle::after {
+  content: 'Gradle';
+}
+
+pre.language-graphql::after {
+  content: 'GraphQL';
+}
+
+pre.language-groovy::after {
+  content: 'Groovy';
+}
+
+pre.language-gv::after {
+  content: 'DOT (Graphviz)';
+}
+
+pre.language-haml::after {
+  content: 'Haml';
+}
+
+pre.language-handlebars::after {
+  content: 'Handlebars';
+}
+
+pre.language-haskell::after {
+  content: 'Haskell';
+}
+
+pre.language-haxe::after {
+  content: 'Haxe';
+}
+
+pre.language-hbs::after {
+  content: 'Handlebars';
+}
+
+pre.language-hcl::after {
+  content: 'HCL';
+}
+
+pre.language-hgignore::after {
+  content: '.hgignore (.ignore)';
+}
+
+pre.language-hlsl::after {
+  content: 'HLSL';
+}
+
+pre.language-hoon::after {
+  content: 'Hoon';
+}
+
+pre.language-hpkp::after {
+  content: 'HTTP Public-Key-Pins';
+}
+
+pre.language-hs::after {
+  content: 'Haskell';
+}
+
+pre.language-hsts::after {
+  content: 'HTTP Strict-Transport-Security';
+}
+
+pre.language-html::after {
+  content: 'HTML (Markup)';
+}
+
+pre.language-http::after {
+  content: 'HTTP';
+}
+
+pre.language-ichigojam::after {
+  content: 'IchigoJam';
+}
+
+pre.language-icon::after {
+  content: 'Icon';
+}
+
+pre.language-icu-message-format::after {
+  content: 'ICU Message Format';
+}
+
+pre.language-idr::after {
+  content: 'Idris';
+}
+
+pre.language-idris::after {
+  content: 'Idris';
+}
+
+pre.language-iecst::after {
+  content: 'Structured Text (IEC 61131-3)';
+}
+
+pre.language-ignore::after {
+  content: '.ignore';
+}
+
+pre.language-inform7::after {
+  content: 'Inform 7';
+}
+
+pre.language-ini::after {
+  content: 'Ini';
+}
+
+pre.language-ino::after {
+  content: 'Arduino';
+}
+
+pre.language-io::after {
+  content: 'Io';
+}
+
+pre.language-j::after {
+  content: 'J';
+}
+
+pre.language-java::after {
+  content: 'Java';
+}
+
+pre.language-javadoc::after {
+  content: 'JavaDoc';
+}
+
+pre.language-javadoclike::after {
+  content: 'JavaDoc-like';
+}
+
+pre.language-javascript::after {
+  content: 'JavaScript';
+}
+
+pre.language-javastacktrace::after {
+  content: 'Java stack trace';
+}
+
+pre.language-jexl::after {
+  content: 'Jexl';
+}
+
+pre.language-jinja2::after {
+  content: 'Django/Jinja2';
+}
+
+pre.language-jolie::after {
+  content: 'Jolie';
+}
+
+pre.language-jq::after {
+  content: 'JQ';
+}
+
+pre.language-js::after {
+  content: 'JavaScript';
+}
+
+pre.language-js-templates::after {
+  content: 'JS Templates';
+}
+
+pre.language-jsdoc::after {
+  content: 'JSDoc';
+}
+
+pre.language-json::after {
+  content: 'JSON';
+}
+
+pre.language-json5::after {
+  content: 'JSON5';
+}
+
+pre.language-jsonp::after {
+  content: 'JSONP';
+}
+
+pre.language-jsstacktrace::after {
+  content: 'JS stack trace';
+}
+
+pre.language-jsx::after {
+  content: 'React JSX';
+}
+
+pre.language-julia::after {
+  content: 'Julia';
+}
+
+pre.language-keepalived::after {
+  content: 'Keepalived Configure';
+}
+
+pre.language-keyman::after {
+  content: 'Keyman';
+}
+
+pre.language-kotlin::after {
+  content: 'Kotlin';
+}
+
+pre.language-kt::after {
+  content: 'Kotlin';
+}
+
+pre.language-kts::after {
+  content: 'Kotlin Script (Kotlin)';
+}
+
+pre.language-kum::after {
+  content: 'KuMir (КуМир)';
+}
+
+pre.language-kumir::after {
+  content: 'KuMir (КуМир)';
+}
+
+pre.language-kusto::after {
+  content: 'Kusto';
+}
+
+pre.language-latex::after {
+  content: 'LaTeX';
+}
+
+pre.language-latte::after {
+  content: 'Latte';
+}
+
+pre.language-ld::after {
+  content: 'GNU Linker Script';
+}
+
+pre.language-less::after {
+  content: 'Less';
+}
+
+pre.language-lilypond::after {
+  content: 'LilyPond';
+}
+
+pre.language-linker-script::after {
+  content: 'GNU Linker Script';
+}
+
+pre.language-liquid::after {
+  content: 'Liquid';
+}
+
+pre.language-lisp::after {
+  content: 'Lisp';
+}
+
+pre.language-livescript::after {
+  content: 'LiveScript';
+}
+
+pre.language-llvm::after {
+  content: 'LLVM IR';
+}
+
+pre.language-log::after {
+  content: 'Log file';
+}
+
+pre.language-lolcode::after {
+  content: 'LOLCODE';
+}
+
+pre.language-lua::after {
+  content: 'Lua';
+}
+
+pre.language-ly::after {
+  content: 'LilyPond';
+}
+
+pre.language-magma::after {
+  content: 'Magma (CAS)';
+}
+
+pre.language-makefile::after {
+  content: 'Makefile';
+}
+
+pre.language-markdown::after {
+  content: 'Markdown';
+}
+
+pre.language-markup::after {
+  content: 'Markup';
+}
+
+pre.language-mata::after {
+  content: 'Mata';
+}
+
+pre.language-mathematica::after {
+  content: 'Mathematica (Wolfram language)';
+}
+
+pre.language-mathml::after {
+  content: 'MathML (Markup)';
+}
+
+pre.language-matlab::after {
+  content: 'MATLAB';
+}
+
+pre.language-maxscript::after {
+  content: 'MAXScript';
+}
+
+pre.language-md::after {
+  content: 'Markdown';
+}
+
+pre.language-mel::after {
+  content: 'MEL';
+}
+
+pre.language-mermaid::after {
+  content: 'Mermaid';
+}
+
+pre.language-metafont::after {
+  content: 'METAFONT';
+}
+
+pre.language-mizar::after {
+  content: 'Mizar';
+}
+
+pre.language-mongodb::after {
+  content: 'MongoDB';
+}
+
+pre.language-monkey::after {
+  content: 'Monkey';
+}
+
+pre.language-moon::after {
+  content: 'MoonScript';
+}
+
+pre.language-moonscript::after {
+  content: 'MoonScript';
+}
+
+pre.language-mscript::after {
+  content: 'PowerQuery';
+}
+
+pre.language-mustache::after {
+  content: 'Mustache (Handlebars)';
+}
+
+pre.language-n1ql::after {
+  content: 'N1QL';
+}
+
+pre.language-n4js::after {
+  content: 'N4JS';
+}
+
+pre.language-n4jsd::after {
+  content: 'N4JS';
+}
+
+pre.language-nand2tetris-hdl::after {
+  content: 'Nand To Tetris HDL';
+}
+
+pre.language-nani::after {
+  content: 'Naninovel Script';
+}
+
+pre.language-naniscript::after {
+  content: 'Naninovel Script';
+}
+
+pre.language-nasm::after {
+  content: 'NASM';
+}
+
+pre.language-nb::after {
+  content: 'Mathematica Notebook (Wolfram language)';
+}
+
+pre.language-neon::after {
+  content: 'NEON';
+}
+
+pre.language-nevod::after {
+  content: 'Nevod';
+}
+
+pre.language-nginx::after {
+  content: 'nginx';
+}
+
+pre.language-nim::after {
+  content: 'Nim';
+}
+
+pre.language-nix::after {
+  content: 'Nix';
+}
+
+pre.language-npmignore::after {
+  content: '.npmignore (.ignore)';
+}
+
+pre.language-nsis::after {
+  content: 'NSIS';
+}
+
+pre.language-objc::after {
+  content: 'Objective-C';
+}
+
+pre.language-objectivec::after {
+  content: 'Objective-C';
+}
+
+pre.language-objectpascal::after {
+  content: 'Object Pascal (Pascal)';
+}
+
+pre.language-ocaml::after {
+  content: 'OCaml';
+}
+
+pre.language-odin::after {
+  content: 'Odin';
+}
+
+pre.language-opencl::after {
+  content: 'OpenCL';
+}
+
+pre.language-opencl-extensions::after {
+  content: 'OpenCL Extensions';
+}
+
+pre.language-openqasm::after {
+  content: 'OpenQasm';
+}
+
+pre.language-oscript::after {
+  content: 'OneScript (BSL (1C:Enterprise))';
+}
+
+pre.language-oz::after {
+  content: 'Oz';
+}
+
+pre.language-parigp::after {
+  content: 'PARI/GP';
+}
+
+pre.language-parser::after {
+  content: 'Parser';
+}
+
+pre.language-pascal::after {
+  content: 'Pascal';
+}
+
+pre.language-pascaligo::after {
+  content: 'Pascaligo';
+}
+
+pre.language-pbfasm::after {
+  content: 'PureBasic';
+}
+
+pre.language-pcaxis::after {
+  content: 'PC-Axis';
+}
+
+pre.language-pcode::after {
+  content: 'PeopleCode';
+}
+
+pre.language-peoplecode::after {
+  content: 'PeopleCode';
+}
+
+pre.language-perl::after {
+  content: 'Perl';
+}
+
+pre.language-php::after {
+  content: 'PHP';
+}
+
+pre.language-php-extras::after {
+  content: 'PHP Extras';
+}
+
+pre.language-phpdoc::after {
+  content: 'PHPDoc';
+}
+
+pre.language-plain::after {
+  content: 'Plain text';
+}
+
+pre.language-plaintext::after {
+  content: 'Plain text';
+}
+
+pre.language-plant-uml::after {
+  content: 'PlantUML';
+}
+
+pre.language-plantuml::after {
+  content: 'PlantUML';
+}
+
+pre.language-plsql::after {
+  content: 'PL/SQL';
+}
+
+pre.language-po::after {
+  content: 'gettext';
+}
+
+pre.language-powerquery::after {
+  content: 'PowerQuery';
+}
+
+pre.language-powershell::after {
+  content: 'PowerShell';
+}
+
+pre.language-pq::after {
+  content: 'PowerQuery';
+}
+
+pre.language-processing::after {
+  content: 'Processing';
+}
+
+pre.language-prolog::after {
+  content: 'Prolog';
+}
+
+pre.language-promql::after {
+  content: 'PromQL';
+}
+
+pre.language-properties::after {
+  content: '.properties';
+}
+
+pre.language-protobuf::after {
+  content: 'Protocol Buffers';
+}
+
+pre.language-psl::after {
+  content: 'PATROL Scripting Language';
+}
+
+pre.language-pug::after {
+  content: 'Pug';
+}
+
+pre.language-puppet::after {
+  content: 'Puppet';
+}
+
+pre.language-pure::after {
+  content: 'Pure';
+}
+
+pre.language-purebasic::after {
+  content: 'PureBasic';
+}
+
+pre.language-purescript::after {
+  content: 'PureScript';
+}
+
+pre.language-purs::after {
+  content: 'PureScript';
+}
+
+pre.language-px::after {
+  content: 'PC-Axis';
+}
+
+pre.language-py::after {
+  content: 'Python';
+}
+
+pre.language-python::after {
+  content: 'Python';
+}
+
+pre.language-q::after {
+  content: 'Q (kdb+ database)';
+}
+
+pre.language-qasm::after {
+  content: 'OpenQasm';
+}
+
+pre.language-qml::after {
+  content: 'QML';
+}
+
+pre.language-qore::after {
+  content: 'Qore';
+}
+
+pre.language-qs::after {
+  content: 'Q#';
+}
+
+pre.language-qsharp::after {
+  content: 'Q#';
+}
+
+pre.language-r::after {
+  content: 'R';
+}
+
+pre.language-racket::after {
+  content: 'Racket';
+}
+
+pre.language-razor::after {
+  content: 'Razor C#';
+}
+
+pre.language-rb::after {
+  content: 'Ruby';
+}
+
+pre.language-rbnf::after {
+  content: 'RBNF (BNF)';
+}
+
+pre.language-reason::after {
+  content: 'Reason';
+}
+
+pre.language-regex::after {
+  content: 'Regex';
+}
+
+pre.language-rego::after {
+  content: 'Rego';
+}
+
+pre.language-renpy::after {
+  content: "Ren'py";
+}
+
+pre.language-res::after {
+  content: 'ReScript';
+}
+
+pre.language-rescript::after {
+  content: 'ReScript';
+}
+
+pre.language-rest::after {
+  content: 'reST (reStructuredText)';
+}
+
+pre.language-rip::after {
+  content: 'Rip';
+}
+
+pre.language-rkt::after {
+  content: 'Racket';
+}
+
+pre.language-roboconf::after {
+  content: 'Roboconf';
+}
+
+pre.language-robot::after {
+  content: 'Robot Framework';
+}
+
+pre.language-robotframework::after {
+  content: 'Robot Framework';
+}
+
+pre.language-rpy::after {
+  content: "Ren'py";
+}
+
+pre.language-rq::after {
+  content: 'SPARQL';
+}
+
+pre.language-rss::after {
+  content: 'RSS (XML)';
+}
+
+pre.language-ruby::after {
+  content: 'Ruby';
+}
+
+pre.language-rust::after {
+  content: 'Rust';
+}
+
+pre.language-sas::after {
+  content: 'SAS';
+}
+
+pre.language-sass::after {
+  content: 'Sass (Sass)';
+}
+
+pre.language-scala::after {
+  content: 'Scala';
+}
+
+pre.language-scheme::after {
+  content: 'Scheme';
+}
+
+pre.language-sclang::after {
+  content: 'SuperCollider';
+}
+
+pre.language-scss::after {
+  content: 'Sass (SCSS)';
+}
+
+pre.language-sh::after {
+  content: 'Shell (Bash)';
+}
+
+pre.language-sh-session::after {
+  content: 'Shell session';
+}
+
+pre.language-shell::after {
+  content: 'Shell (Bash)';
+}
+
+pre.language-shell-session::after {
+  content: 'Shell session';
+}
+
+pre.language-shellsession::after {
+  content: 'Shell session';
+}
+
+pre.language-shortcode::after {
+  content: 'Shortcode (BBcode)';
+}
+
+pre.language-sln::after {
+  content: 'Solution file';
+}
+
+pre.language-smali::after {
+  content: 'Smali';
+}
+
+pre.language-smalltalk::after {
+  content: 'Smalltalk';
+}
+
+pre.language-smarty::after {
+  content: 'Smarty';
+}
+
+pre.language-sml::after {
+  content: 'SML';
+}
+
+pre.language-smlnj::after {
+  content: 'SML/NJ (SML)';
+}
+
+pre.language-sol::after {
+  content: 'Solidity (Ethereum)';
+}
+
+pre.language-solidity::after {
+  content: 'Solidity (Ethereum)';
+}
+
+pre.language-solution-file::after {
+  content: 'Solution file';
+}
+
+pre.language-soy::after {
+  content: 'Soy (Closure Template)';
+}
+
+pre.language-sparql::after {
+  content: 'SPARQL';
+}
+
+pre.language-splunk-spl::after {
+  content: 'Splunk SPL';
+}
+
+pre.language-sqf::after {
+  content: 'SQF: Status Quo Function (Arma 3)';
+}
+
+pre.language-sql::after {
+  content: 'SQL';
+}
+
+pre.language-squirrel::after {
+  content: 'Squirrel';
+}
+
+pre.language-ssml::after {
+  content: 'SSML (XML)';
+}
+
+pre.language-stan::after {
+  content: 'Stan';
+}
+
+pre.language-stata::after {
+  content: 'Stata Ado';
+}
+
+pre.language-stylus::after {
+  content: 'Stylus';
+}
+
+pre.language-supercollider::after {
+  content: 'SuperCollider';
+}
+
+pre.language-svg::after {
+  content: 'SVG (Markup)';
+}
+
+pre.language-swift::after {
+  content: 'Swift';
+}
+
+pre.language-systemd::after {
+  content: 'Systemd configuration file';
+}
+
+pre.language-t4::after {
+  content: 'T4 Text Templates (C#)';
+}
+
+pre.language-t4-cs::after {
+  content: 'T4 Text Templates (C#)';
+}
+
+pre.language-t4-templating::after {
+  content: 'T4 templating';
+}
+
+pre.language-t4-vb::after {
+  content: 'T4 Text Templates (VB)';
+}
+
+pre.language-tap::after {
+  content: 'TAP';
+}
+
+pre.language-tcl::after {
+  content: 'Tcl';
+}
+
+pre.language-tex::after {
+  content: 'TeX (LaTeX)';
+}
+
+pre.language-text::after {
+  content: 'Plain text';
+}
+
+pre.language-textile::after {
+  content: 'Textile';
+}
+
+pre.language-toml::after {
+  content: 'TOML';
+}
+
+pre.language-tree-view::after {
+  content: 'Treeview';
+}
+
+pre.language-treeview::after {
+  content: 'Treeview';
+}
+
+pre.language-tremor::after {
+  content: 'Tremor';
+}
+
+pre.language-trickle::after {
+  content: 'trickle (Tremor)';
+}
+
+pre.language-trig::after {
+  content: 'TriG (Turtle)';
+}
+
+pre.language-troy::after {
+  content: 'troy (Tremor)';
+}
+
+pre.language-ts::after {
+  content: 'TypeScript';
+}
+
+pre.language-tsconfig::after {
+  content: 'TSConfig (TypoScript)';
+}
+
+pre.language-tsx::after {
+  content: 'React TSX';
+}
+
+pre.language-tt2::after {
+  content: 'Template Toolkit 2';
+}
+
+pre.language-turtle::after {
+  content: 'Turtle';
+}
+
+pre.language-twig::after {
+  content: 'Twig';
+}
+
+pre.language-txt::after {
+  content: 'Plain text';
+}
+
+pre.language-typescript::after {
+  content: 'TypeScript';
+}
+
+pre.language-typoscript::after {
+  content: 'TypoScript';
+}
+
+pre.language-uc::after {
+  content: 'UnrealScript';
+}
+
+pre.language-unrealscript::after {
+  content: 'UnrealScript';
+}
+
+pre.language-uorazor::after {
+  content: 'UO Razor Script';
+}
+
+pre.language-uri::after {
+  content: 'URI';
+}
+
+pre.language-url::after {
+  content: 'URL (URI)';
+}
+
+pre.language-uscript::after {
+  content: 'UnrealScript';
+}
+
+pre.language-v::after {
+  content: 'V';
+}
+
+pre.language-vala::after {
+  content: 'Vala';
+}
+
+pre.language-vb::after {
+  content: 'Visual Basic';
+}
+
+pre.language-vba::after {
+  content: 'VBA (Visual Basic)';
+}
+
+pre.language-vbnet::after {
+  content: 'VB.Net';
+}
+
+pre.language-velocity::after {
+  content: 'Velocity';
+}
+
+pre.language-verilog::after {
+  content: 'Verilog';
+}
+
+pre.language-vhdl::after {
+  content: 'VHDL';
+}
+
+pre.language-vim::after {
+  content: 'vim';
+}
+
+pre.language-visual-basic::after {
+  content: 'Visual Basic';
+}
+
+pre.language-warpscript::after {
+  content: 'WarpScript';
+}
+
+pre.language-wasm::after {
+  content: 'WebAssembly';
+}
+
+pre.language-web-idl::after {
+  content: 'Web IDL';
+}
+
+pre.language-webidl::after {
+  content: 'Web IDL';
+}
+
+pre.language-webmanifest::after {
+  content: 'Web App Manifest (JSON)';
+}
+
+pre.language-wgsl::after {
+  content: 'WGSL';
+}
+
+pre.language-wiki::after {
+  content: 'Wiki markup';
+}
+
+pre.language-wl::after {
+  content: 'Wolfram language';
+}
+
+pre.language-wolfram::after {
+  content: 'Wolfram language';
+}
+
+pre.language-wren::after {
+  content: 'Wren';
+}
+
+pre.language-xeora::after {
+  content: 'Xeora';
+}
+
+pre.language-xeoracube::after {
+  content: 'XeoraCube (Xeora)';
+}
+
+pre.language-xls::after {
+  content: 'Excel Formula';
+}
+
+pre.language-xlsx::after {
+  content: 'Excel Formula';
+}
+
+pre.language-xml::after {
+  content: 'XML';
+}
+
+pre.language-xml-doc::after {
+  content: 'XML doc (.net)';
+}
+
+pre.language-xojo::after {
+  content: 'Xojo (REALbasic)';
+}
+
+pre.language-xquery::after {
+  content: 'XQuery';
+}
+
+pre.language-yaml::after {
+  content: 'YAML';
+}
+
+pre.language-yang::after {
+  content: 'YANG';
+}
+
+pre.language-yml::after {
+  content: 'YAML';
+}
+
+pre.language-zig::after {
+  content: 'Zig';
+}
